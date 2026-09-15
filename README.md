@@ -2,6 +2,10 @@
 
 A compact, one-column, A4 CV template designed manually for readable PDF output and straightforward ATS text extraction. It does not derive from another CV template.
 
+## Preview
+
+![Example CV generated from the LaTeX template](assets/example-preview.png)
+
 ## Requirements
 
 - XeLaTeX and `latexmk`
