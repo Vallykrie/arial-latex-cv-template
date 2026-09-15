@@ -54,7 +54,7 @@
 }
 
 \newcommand{\cventry}[4]{%
-  \begin{tabularx}{\textwidth}{@{}Xr@{}}
+  \begin{tabularx}{\textwidth}{@{}X@{\hspace{1em}}r@{}}
     \textbf{#1} & #2 \\
     \textit{#3} & \\
   \end{tabularx}
@@ -76,7 +76,7 @@
 \newcommand{\cvskill}[2]{#1 & #2 \\}
 
 \newcommand{\cvachievement}[3]{%
-  \begin{tabularx}{\textwidth}{@{}Xr@{}}
+  \begin{tabularx}{\textwidth}{@{}X@{\hspace{1em}}r@{}}
     \textbf{#1} & #2 \\
   \end{tabularx}
   \if\relax\detokenize{#3}\relax\else
@@ -86,7 +86,7 @@
 }
 
 \newcommand{\cveducation}[3]{%
-  \begin{tabularx}{\textwidth}{@{}Xr@{}}
+  \begin{tabularx}{\textwidth}{@{}X@{\hspace{1em}}r@{}}
     \textbf{#1} & #2 \\
     \textit{#3} & \\
   \end{tabularx}
