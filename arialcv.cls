@@ -2,7 +2,7 @@
 % Copyright (c) 2026 Pande Kadek Nathan Prabhaswara
 % Licensed under the MIT License.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{arialcv}[2026/09/15 v1.0.0 Arial CV class]
+\ProvidesClass{arialcv}[2026/12/03 v1.0.1 Arial CV class]
 
 \LoadClass[10pt,a4paper]{article}
 
@@ -58,7 +58,9 @@
     \textbf{#1} & #2 \\
     \textit{#3} & \\
   \end{tabularx}
-  \if\relax\detokenize{#4}\relax\else
+  \if\relax\detokenize{#4}\relax
+    \par% no Technologies line: end the paragraph so no blank gap is left
+  \else
     \vspace{-1pt}{\fontsize{9.2}{11}\selectfont \textbf{Technologies:} #4\par}
   \fi
   \vspace{1pt}

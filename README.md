@@ -31,6 +31,8 @@ The command compiles `example.tex` with XeLaTeX and creates `example.pdf`. Run `
 
 Reusable commands include `\cvheader`, `\cvsummary`, `\cventry`, the `cvitems` and `cvskills` environments, `\cvskill`, `\cveducation`, and `\cvachievement`.
 
+The last argument of `\cventry` is the Technologies line. Leave it empty (`{}`) for a role without one, and the bullets start right under the title with no blank gap.
+
 ## License
 
 The LaTeX source is available under the MIT License. Arial remains subject to its owner's license.
